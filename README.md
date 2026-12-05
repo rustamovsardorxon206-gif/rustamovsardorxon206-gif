@@ -18,4 +18,6 @@
 ---
 [![](https://komarev.com/ghpvc/?username=rustamovsardorxon206-gif&icon=0&color=0)](https://visitcount.itsvg.in)
 
+### 🚀 Open Source Contributions
+- **[GitJobHunter](https://github.com/ayoubak141/GitJobHunter/pull/11)** — Added Telegram output notification support with HTML escaping, message splitting, and unit tests (Merged PR #11).
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
